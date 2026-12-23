@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+*.pdf
+*.zip
+*.dta
+*.do
+*.tex
+improved/inputs/

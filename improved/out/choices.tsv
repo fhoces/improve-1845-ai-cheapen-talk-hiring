@@ -1,0 +1,4 @@
+choice	options	chosen	why	place in the paper or in the authors' files
+Correction of the standard errors for the number of effects	count all effects; leave out the effects nested in the clusters; none	leave out the receiver effects, count the others less one level each	it is the documented rule of the Stata command reghdfe when errors are clustered by receiver; all eight standard errors then print as the authors' do	accuracy-table.do line 29; Tables/5.tex
+Groups with a single row	keep; drop	drop	reghdfe drops them by default; here there are none, 6,438 rows are used in every column	accuracy-table.do line 29
+Which effects are absorbed	those of the script; those of Equation 3 read alone	sender, receiver, setting and pitch order, each entered once	the script and the note of Table 5 agree	accuracy-table.do line 29; PDF page 31

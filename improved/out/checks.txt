@@ -1,0 +1,12 @@
+Table 5, cells equal at the printed digits: 40 of 40
+  b: 8 of 8
+  se: 8 of 8
+  r2: 8 of 8
+  mean: 8 of 8
+  n: 8 of 8
+Main output, the four log columns (printed, ours, gap in percent, rounds to the printed digits, within 4 percent):
+  column 3: .043, 0.04313, 0.3, TRUE, TRUE
+  column 4: .041, 0.04053, -1.2, TRUE, TRUE
+  column 7: .092, 0.09205, 0.1, TRUE, TRUE
+  column 8: .077, 0.07714, 0.2, TRUE, TRUE
+As percent changes, 100(exp(b) - 1): 4.4, 4.1, 9.6, 8.0 (paper: 4 to 9)

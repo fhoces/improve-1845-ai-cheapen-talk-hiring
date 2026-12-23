@@ -1,0 +1,7 @@
+rows 6440 | senders, receivers, domains, positions [343, 801, 4, 8]
+rows with no belief 2 | missing values in the other columns used 0
+belief takes the midpoints [0.1, 0.3, 0.5, 0.7, 0.9]
+exp_var equals p(1 - p) in every row: True
+effects with a single row 0
+log variance of belief: difference in means 0.04313, with all effects 0.04053 (printed, columns 3 and 4: .043 and .041)
+log squared error: difference in means 0.09205, with all effects 0.07714 (printed, columns 7 and 8: .092 and .077)

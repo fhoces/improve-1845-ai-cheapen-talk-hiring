@@ -1,0 +1,12 @@
+column 1: b 0.006352 (R 0.006352), se 0.001782 (R 0.001782), R2 0.00231, K 2
+column 2: b 0.005943 (R 0.005943), se 0.001858 (R 0.001858), R2 0.26010, K 353
+column 3: b 0.043127 (R 0.043127), se 0.011883 (R 0.011883), R2 0.00238, K 2
+column 4: b 0.040527 (R 0.040527), se 0.012358 (R 0.012359), R2 0.26212, K 353
+column 5: b 0.003023 (R 0.003023), se 0.006748 (R 0.006748), R2 0.00003, K 2
+column 6: b 0.001148 (R 0.001148), se 0.007409 (R 0.007409), R2 0.20460, K 353
+column 7: b 0.092048 (R 0.092048), se 0.038550 (R 0.038550), R2 0.00090, K 2
+column 8: b 0.077137 (R 0.077137), se 0.040971 (R 0.040975), R2 0.21913, K 353
+largest relative gap between the two calculations: 8.2e-05
+Table 3, rows non-expert and expert: [[926, 648, 651, 688, 340], [721, 597, 707, 766, 394]], chi2 37.3575 (printed 37.3575)
+Table 4 on the 6438 rows with a belief: [[703, 679, 643, 599, 546], [617, 735, 715, 686, 515]], chi2 16.9464
+Table 4 as the authors' script counts it, the 2 rows without a belief in the last column: [[703, 679, 643, 599, 546], [617, 735, 715, 686, 517]], chi2 16.7709 (printed 16.7709)
