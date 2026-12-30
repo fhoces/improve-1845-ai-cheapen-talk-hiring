@@ -5,8 +5,8 @@
 | Study | Does AI Cheapen Talk? Theory and Evidence From Global Entrepreneurship and Hiring |
 | Authors | Bo Cowgill, Pablo Hernández-Lagos and Nataliya Langburd Wright, 2026 |
 | Version used | IZA Discussion Paper 18442, March 2026, https://www.iza.org/publications/dp/18442, with the replication files of the journal article, https://doi.org/10.1287/mnsc.2024.07027 |
-| Census score before | 4 of 7: licensed software, needs Stata; code and data are public |
-| Census score after | 6 of 7: runs from the authors' processed data and matches; mark "our translation". The raw survey files are not distributed |
+| Census score before | 3 of 6: licensed software, needs Stata; code and data are public |
+| Census score after | 5 of 6: runs from the authors' processed data and matches; mark "our translation". The raw survey files are not distributed |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), plan and build; a second Claude Opus 5.6 agent, check, corrections to this report and layout of the repository; under the census project's improvement protocol |
 | Cost | 2.29 dollars at API list prices: 1.12 for the searches, the code and its checks and 1.17 for the second check and this repository |
